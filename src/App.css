@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+body{
+    color: #4b4b4b;
+}
+
+.carousel-image{
+    width: 250px;
+    height: 250px!important;
+    object-fit: cover!important;
+}
+.carousel-root .carousel-carousel-slide .carousel-arrow{
+    display: none;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0 1rem;
+    width: 30px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.carousel-root:hover .carousel-carousel-slide .carousel-arrow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+}
